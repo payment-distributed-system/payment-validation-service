@@ -1,4 +1,4 @@
-package com.payment_distributed_system.payments;
+package com.hulkhiretech.payment;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

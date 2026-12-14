@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-PaymentValidationServiceApplication<com.payment-distributed-system.payments-payment-validation-service>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.hulkhiretech.payment.PaymentValidationServiceApplication",
+            "projectName": "com.payment-distributed-system.payments-payment-validation-service",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

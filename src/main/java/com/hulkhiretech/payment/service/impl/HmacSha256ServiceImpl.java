@@ -10,19 +10,33 @@ import javax.crypto.spec.SecretKeySpec;
 import org.springframework.stereotype.Service;
 
 import com.hulkhiretech.payment.service.HmacSha256Service;
+import com.hulkhiretech.payment.util.JsonUtil;
 
+import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
 @Slf4j
 @Service
+@RequiredArgsConstructor
 public class HmacSha256ServiceImpl implements HmacSha256Service {
 
     private static final String HMAC_SHA256 = "HmacSHA256";
 
     private final String secretKey="merchant-secret-key";
+    private final JsonUtil jsonUtil;
+
 
     //create a method to verify the generated signature with the signature sent in the request header
     @Override
-    public String verifySignature(String generatedSignature, String requestSignature) {
+    public String verifySignature(Object jsonRequest, String requestSignature) {
+        log.info("jsonRequest: {}", jsonRequest);
+        log.info("incomngSignature: {}", requestSignature);
+        
+        String canonicalJson = jsonUtil.CanonicalJson(jsonRequest);
+        log.info("Canonical JSON: {}", canonicalJson);
+
+
+        String generatedSignature = generateSignature(canonicalJson, requestSignature);
+        
          if(generatedSignature.equals(requestSignature)) {
             log.info("Hmac-Signature is valid");
              return "Hmac Signature is valid";
@@ -32,7 +46,6 @@ public class HmacSha256ServiceImpl implements HmacSha256Service {
          }
     }
 
-    @Override
     public String generateSignature(String jsonRequest, String signature) {
         log.info("Generating HMAC-SHA256 signature for JSON request: {}", jsonRequest);
         log.info("Using signature: {}", signature);

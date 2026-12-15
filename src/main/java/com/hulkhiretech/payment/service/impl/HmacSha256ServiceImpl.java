@@ -25,10 +25,10 @@ public class HmacSha256ServiceImpl implements HmacSha256Service {
     public String verifySignature(String generatedSignature, String requestSignature) {
          if(generatedSignature.equals(requestSignature)) {
             log.info("Hmac-Signature is valid");
-             return "Signature is valid";
+             return "Hmac Signature is valid";
          } else {
              log.info("Hmac-Signature is invalid");
-             return "Signature is invalid";
+             return "Hmac Signature is invalid";
          }
     }
 

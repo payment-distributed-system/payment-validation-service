@@ -30,7 +30,15 @@ public class HmacSha256ServiceImpl implements HmacSha256Service {
     public String verifySignature(Object jsonRequest, String requestSignature) {
         log.info("jsonRequest: {}", jsonRequest);
         log.info("incomngSignature: {}", requestSignature);
-        
+
+        if (jsonRequest == null || jsonRequest.toString().isBlank()) {
+            throw new RuntimeException("JSON request body must not be null or empty");
+        }
+
+        if (requestSignature == null || requestSignature.isBlank()) {
+            throw new RuntimeException("Request signature must not be null or empty");
+        }
+
         String canonicalJson = jsonUtil.CanonicalJson(jsonRequest);
         log.info("Canonical JSON: {}", canonicalJson);
 

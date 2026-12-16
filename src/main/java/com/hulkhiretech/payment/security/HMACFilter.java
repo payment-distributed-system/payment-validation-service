@@ -52,18 +52,7 @@ public class HMACFilter extends OncePerRequestFilter {
         //verify the Hmac signature from here
         hmacSha256Service.verifySignature(preparedRequestBody, incomingHmacSignature);
         
-
-       SecurityContext context = SecurityContextHolder.createEmptyContext();
-			
-			HmacAuthenticationToken authentication =
-			        new HmacAuthenticationToken(
-			                "MERCHANT",
-			                null,
-			                Collections.emptyList());
-			authentication.setDetails(incomingHmacSignature);
-			
-			context.setAuthentication(authentication);
-			SecurityContextHolder.setContext(context);
+        setAuthenticationContext(wrappedRequest, incomingHmacSignature);
 
             
         filterChain.doFilter(wrappedRequest, servletResponse);
@@ -72,5 +61,20 @@ public class HMACFilter extends OncePerRequestFilter {
 
     }
 
+    private void setAuthenticationContext(
+            WrapperRequest wrappedRequest,
+            String incomingHmacSignature) {
+        SecurityContext context = SecurityContextHolder.createEmptyContext();
+
+        HmacAuthenticationToken authentication =
+                new HmacAuthenticationToken(
+                        "MERCHANT",
+                        null,
+                        Collections.emptyList());
+        authentication.setDetails(incomingHmacSignature);
+
+        context.setAuthentication(authentication);
+        SecurityContextHolder.setContext(context);
+    }
 
 }

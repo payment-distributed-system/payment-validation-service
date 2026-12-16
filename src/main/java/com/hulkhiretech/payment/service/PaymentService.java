@@ -4,5 +4,5 @@ import com.hulkhiretech.payment.pojo.PaymentRequest;
 
 public interface PaymentService {
 
-    PaymentRequest createPayment(PaymentRequest request);
+    String createPayment(PaymentRequest request);
 }

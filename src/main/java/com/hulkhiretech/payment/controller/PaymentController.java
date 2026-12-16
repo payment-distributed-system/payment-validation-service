@@ -21,10 +21,10 @@ public class PaymentController {
     }
 
     @PostMapping("/v1/payments")
-    public PaymentRequest createPayment(@RequestBody PaymentRequest request,
+    public String createPayment(@RequestBody PaymentRequest request,
                                 @RequestHeader("Hmac-Signature") String signature) {
         log.info("PaymentController.createPayment() called with request: {}", request);
-        PaymentRequest response=PaymentService.createPayment(request);
+        String response=PaymentService.createPayment(request);
 
         return response;
     }

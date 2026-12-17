@@ -7,6 +7,11 @@ import java.io.InputStreamReader;
 import java.nio.charset.Charset;
 import java.nio.charset.StandardCharsets;
 
+import org.springframework.http.HttpStatus;
+
+import com.hulkhiretech.payment.constant.ErrorCodeEnum;
+import com.hulkhiretech.payment.exception.ValidationException;
+
 import jakarta.servlet.ReadListener;
 import jakarta.servlet.ServletInputStream;
 import jakarta.servlet.http.HttpServletRequest;
@@ -44,7 +49,10 @@ public class WrapperRequest extends HttpServletRequestWrapper {
             @Override
             public void setReadListener(ReadListener readListener) {
                 if (readListener == null) {
-                    throw new IllegalArgumentException("ReadListener must not be null");
+                    throw new ValidationException(
+                            ErrorCodeEnum.READ_LISTENER_MISSING.getErrorCode(),
+                            ErrorCodeEnum.READ_LISTENER_MISSING.getErrorMessage(),
+                            HttpStatus.INTERNAL_SERVER_ERROR);
                 }
 
                 try {

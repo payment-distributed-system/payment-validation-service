@@ -13,8 +13,22 @@ public class ValidationException extends RuntimeException {
         this.httpStatus = httpStatus;
     }
 
+    public ValidationException(
+            String errorCode,
+            String message,
+            HttpStatus httpStatus,
+            Throwable cause) {
+        super(message, cause);
+        this.errorCode = errorCode;
+        this.httpStatus = httpStatus;
+    }
+
     public String getErrorCode() {
         return errorCode;
+    }
+
+    public String getErrorMessage() {
+        return getMessage();
     }
 
     public HttpStatus getHttpStatus() {

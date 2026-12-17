@@ -1,10 +1,13 @@
 package com.hulkhiretech.payment.util;
 
+import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Component;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.hulkhiretech.payment.constant.ErrorCodeEnum;
+import com.hulkhiretech.payment.exception.ValidationException;
 
 @Component
 public class JsonUtil {
@@ -22,7 +25,11 @@ public class JsonUtil {
                     : objectMapper.valueToTree(value);
             return objectMapper.writeValueAsString(json);
         } catch (JsonProcessingException exception) {
-            throw new IllegalStateException("Unable to serialize value as canonical JSON", exception);
+            throw new ValidationException(
+                    ErrorCodeEnum.CANONICAL_JSON_SERIALIZATION_FAILED.getErrorCode(),
+                    ErrorCodeEnum.CANONICAL_JSON_SERIALIZATION_FAILED.getErrorMessage(),
+                    HttpStatus.INTERNAL_SERVER_ERROR,
+                    exception);
         }
     }
 
@@ -30,7 +37,11 @@ public class JsonUtil {
         try {
             return objectMapper.writeValueAsString(objectMapper.readTree(json));
         } catch (JsonProcessingException exception) {
-            throw new IllegalStateException("Unable to prepare JSON", exception);
+            throw new ValidationException(
+                    ErrorCodeEnum.JSON_PREPARATION_FAILED.getErrorCode(),
+                    ErrorCodeEnum.JSON_PREPARATION_FAILED.getErrorMessage(),
+                    HttpStatus.BAD_REQUEST,
+                    exception);
         }
     }
 
@@ -38,7 +49,23 @@ public class JsonUtil {
         try {
             return objectMapper.readTree(json);
         } catch (JsonProcessingException exception) {
-            throw new IllegalStateException("Unable to prepare JSON object", exception);
+            throw new ValidationException(
+                    ErrorCodeEnum.JSON_OBJECT_PREPARATION_FAILED.getErrorCode(),
+                    ErrorCodeEnum.JSON_OBJECT_PREPARATION_FAILED.getErrorMessage(),
+                    HttpStatus.BAD_REQUEST,
+                    exception);
+        }
+    }
+
+    public String convertObjectToJson(Object value) {
+        try {
+            return objectMapper.writeValueAsString(value);
+        } catch (JsonProcessingException exception) {
+            throw new ValidationException(
+                    ErrorCodeEnum.CANONICAL_JSON_SERIALIZATION_FAILED.getErrorCode(),
+                    ErrorCodeEnum.CANONICAL_JSON_SERIALIZATION_FAILED.getErrorMessage(),
+                    HttpStatus.INTERNAL_SERVER_ERROR,
+                    exception);
         }
     }
 }

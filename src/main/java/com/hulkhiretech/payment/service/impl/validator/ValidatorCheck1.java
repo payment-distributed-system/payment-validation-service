@@ -3,6 +3,7 @@ package com.hulkhiretech.payment.service.impl.validator;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 
+import com.hulkhiretech.payment.constant.ErrorCodeEnum;
 import com.hulkhiretech.payment.exception.ValidationException;
 import com.hulkhiretech.payment.pojo.PaymentRequest;
 import com.hulkhiretech.payment.service.BusinessValidator;
@@ -20,8 +21,8 @@ public class ValidatorCheck1 implements BusinessValidator {
                 && request.getUser().getFirstName() != null
                 && request.getUser().getFirstName().contains("TEMP")) {
             throw new ValidationException(
-                    "10001",
-                    "First name must not contain TEMP",
+                    ErrorCodeEnum.FIRST_NAME_TEMP.getErrorCode(),
+                    ErrorCodeEnum.FIRST_NAME_TEMP.getErrorMessage(),
                     HttpStatus.BAD_REQUEST);
         }
     }

@@ -1,16 +1,18 @@
 package com.hulkhiretech.payment.configuration;
 
+import com.hulkhiretech.payment.security.HMACFilter;
+import com.hulkhiretech.payment.security.ExceptionHandlerFilterHey;
+import com.hulkhiretech.payment.service.HmacSha256Service;
+import com.hulkhiretech.payment.util.JsonUtil;
+
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
 import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.web.SecurityFilterChain;
+import org.springframework.security.web.session.DisableEncodeUrlFilter;
 import org.springframework.security.web.authentication.logout.LogoutFilter;
-
-import com.hulkhiretech.payment.security.HMACFilter;
-import com.hulkhiretech.payment.service.HmacSha256Service;
-import com.hulkhiretech.payment.util.JsonUtil;
 
 @Configuration
 @EnableWebSecurity
@@ -32,6 +34,9 @@ public class SecurityConfiguration {
 			authorize
 				.anyRequest().authenticated()
 		)
+		.addFilterBefore(
+				new ExceptionHandlerFilterHey(jsonUtil),
+				DisableEncodeUrlFilter.class)
 		.addFilterAfter(new HMACFilter(hmacSha256Service, jsonUtil), LogoutFilter.class)
 		.sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS));
 

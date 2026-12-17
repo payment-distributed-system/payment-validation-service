@@ -7,8 +7,11 @@ import java.util.Base64;
 import javax.crypto.Mac;
 import javax.crypto.spec.SecretKeySpec;
 
+import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 
+import com.hulkhiretech.payment.constant.ErrorCodeEnum;
+import com.hulkhiretech.payment.exception.ValidationException;
 import com.hulkhiretech.payment.service.HmacSha256Service;
 import com.hulkhiretech.payment.util.JsonUtil;
 
@@ -32,11 +35,17 @@ public class HmacSha256ServiceImpl implements HmacSha256Service {
         log.info("incomngSignature: {}", requestSignature);
 
         if (jsonRequest == null || jsonRequest.toString().isBlank()) {
-            throw new RuntimeException("JSON request body must not be null or empty");
+            throw new ValidationException(
+                    ErrorCodeEnum.EMPTY_JSON_REQUEST_BODY.getErrorCode(),
+                    ErrorCodeEnum.EMPTY_JSON_REQUEST_BODY.getErrorMessage(),
+                    HttpStatus.BAD_REQUEST);
         }
 
         if (requestSignature == null || requestSignature.isBlank()) {
-            throw new RuntimeException("Request signature must not be null or empty");
+            throw new ValidationException(
+                    ErrorCodeEnum.EMPTY_REQUEST_SIGNATURE.getErrorCode(),
+                    ErrorCodeEnum.EMPTY_REQUEST_SIGNATURE.getErrorMessage(),
+                    HttpStatus.BAD_REQUEST);
         }
 
         String canonicalJson = jsonUtil.CanonicalJson(jsonRequest);
@@ -63,7 +72,11 @@ public class HmacSha256ServiceImpl implements HmacSha256Service {
             byte[] generatedSignature = mac.doFinal(jsonRequest.getBytes(StandardCharsets.UTF_8));
             return Base64.getEncoder().encodeToString(generatedSignature);
         } catch (GeneralSecurityException exception) {
-            throw new IllegalStateException("Unable to generate HMAC-SHA256 signature", exception);
+            throw new ValidationException(
+                    ErrorCodeEnum.HMAC_GENERATION_FAILED.getErrorCode(),
+                    ErrorCodeEnum.HMAC_GENERATION_FAILED.getErrorMessage(),
+                    HttpStatus.INTERNAL_SERVER_ERROR,
+                    exception);
         }
     }
 }

@@ -1,5 +1,9 @@
 package com.hulkhiretech.payment.service.impl.validator;
 
+import org.springframework.http.HttpStatus;
+
+import com.hulkhiretech.payment.constant.ErrorCodeEnum;
+import com.hulkhiretech.payment.exception.ValidationException;
 import com.hulkhiretech.payment.service.BusinessValidator;
 
 public enum ValidatorRuleEnum {
@@ -21,6 +25,9 @@ public enum ValidatorRuleEnum {
             }
         }
 
-        throw new IllegalArgumentException("Unknown validator name: " + validatorName);
+        throw new ValidationException(
+                ErrorCodeEnum.UNKNOWN_VALIDATOR.getErrorCode(),
+                ErrorCodeEnum.UNKNOWN_VALIDATOR.getErrorMessage() + validatorName,
+                HttpStatus.INTERNAL_SERVER_ERROR);
     }
 }

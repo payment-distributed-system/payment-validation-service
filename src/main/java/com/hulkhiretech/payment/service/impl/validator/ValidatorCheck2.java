@@ -7,7 +7,7 @@ import com.hulkhiretech.payment.service.BusinessValidator;
 
 import lombok.extern.slf4j.Slf4j;
 @Slf4j
-@Service("CHECK2")
+@Service
 public class ValidatorCheck2 implements BusinessValidator {
 
     @Override

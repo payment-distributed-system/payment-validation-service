@@ -7,7 +7,7 @@ import com.hulkhiretech.payment.exception.ValidationException;
 import com.hulkhiretech.payment.service.BusinessValidator;
 
 public enum ValidatorRuleEnum {
-    CHECK1("CHECK1", ValidatorCheck1.class),
+    CHECK1("CHECK1", DuplicateTxnCheck.class),
     CHECK2("CHECK2", ValidatorCheck2.class);
 
     private final String validatorName;

@@ -11,7 +11,8 @@ public enum ErrorCodeEnum {
     JSON_PREPARATION_FAILED("10006", "Unable to prepare JSON"),
     JSON_OBJECT_PREPARATION_FAILED("10007", "Unable to prepare JSON object"),
     HMAC_GENERATION_FAILED("10008", "Unable to generate HMAC-SHA256 signature"),
-    READ_LISTENER_MISSING("10009", "ReadListener must not be null");
+    READ_LISTENER_MISSING("10009", "ReadListener must not be null"),
+    DUPLICATE_MERCHANT_TXN_REFERENCE("10010", "Transaction is failed due to duplicate merchant transaction reference");
 
     private final String errorCode;
     private final String errorMessage;

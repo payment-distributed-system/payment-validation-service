@@ -12,7 +12,8 @@ public enum ErrorCodeEnum {
     JSON_OBJECT_PREPARATION_FAILED("10007", "Unable to prepare JSON object"),
     HMAC_GENERATION_FAILED("10008", "Unable to generate HMAC-SHA256 signature"),
     READ_LISTENER_MISSING("10009", "ReadListener must not be null"),
-    DUPLICATE_MERCHANT_TXN_REFERENCE("10010", "Transaction is failed due to duplicate merchant transaction reference");
+    DUPLICATE_MERCHANT_TXN_REFERENCE("10010", "Transaction is failed due to duplicate merchant transaction reference"),
+    PAYMENT_ATTEMPT_THRESHOLD_EXCEEDED("10011", "Payment attempt threshold exceeded");
 
     private final String errorCode;
     private final String errorMessage;

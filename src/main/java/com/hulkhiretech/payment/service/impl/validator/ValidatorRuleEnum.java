@@ -7,8 +7,8 @@ import com.hulkhiretech.payment.exception.ValidationException;
 import com.hulkhiretech.payment.service.BusinessValidator;
 
 public enum ValidatorRuleEnum {
-    CHECK1("CHECK1", DuplicateTxnCheck.class),
-    CHECK2("CHECK2", PaymentAttemptThresholdCheck.class);
+    DUPLICATION_TXN_RULE("DUPLICATION_TXN_RULE", DuplicateTxnCheck.class),
+    PAYMENT_ATTEMPT_THRESHOLD_RULE("PAYMENT_ATTEMPT_THRESHOLD_RULE", PaymentAttemptThresholdCheck.class);
 
     private final String validatorName;
     private final Class<? extends BusinessValidator> validatorClass;

@@ -1,15 +1,20 @@
 package com.hulkhiretech.payment.entity;
 
 import java.time.LocalDateTime;
+import java.util.ArrayList;
+import java.util.List;
 
 import org.hibernate.annotations.CreationTimestamp;
 import org.hibernate.annotations.UpdateTimestamp;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+import jakarta.persistence.FetchType;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
+import jakarta.persistence.OneToMany;
+import jakarta.persistence.OrderBy;
 import jakarta.persistence.Table;
 import jakarta.persistence.UniqueConstraint;
 import lombok.Getter;
@@ -35,7 +40,7 @@ public class ValidationRuleEntity {
     private String validatorName;
 
     @Column(name = "is_active", nullable = false)
-    private boolean active;
+    private boolean isActive;
 
     @Column(name = "priority", nullable = false)
     private Short priority;
@@ -47,4 +52,10 @@ public class ValidationRuleEntity {
     @UpdateTimestamp
     @Column(name = "updated_at", nullable = false)
     private LocalDateTime updatedAt;
+
+    //creata a one to many mapping with ValidationRuleParamEntity
+    @OneToMany(mappedBy = "validationRule", fetch = FetchType.LAZY)
+    @OrderBy("id ASC")
+    private List<ValidationRuleParamEntity> params = new ArrayList<>();
+
 }

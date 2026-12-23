@@ -6,6 +6,7 @@ import org.springframework.web.bind.annotation.RequestHeader;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.hulkhiretech.payment.pojo.PaymentRequest;
+import com.hulkhiretech.payment.pojo.PaymentResponse;
 import com.hulkhiretech.payment.service.PaymentService;
 
 import lombok.extern.slf4j.Slf4j;
@@ -21,10 +22,10 @@ public class PaymentController {
     }
 
     @PostMapping("/v1/payments")
-    public String createPayment(@RequestBody PaymentRequest request,
+    public PaymentResponse createPayment(@RequestBody PaymentRequest request,
                                 @RequestHeader("Hmac-Signature") String signature) {
         log.info("PaymentController.createPayment() called with request: {}", request);
-        String response=PaymentService.createPayment(request);
+        PaymentResponse response=PaymentService.createPayment(request);
 
         return response;
     }

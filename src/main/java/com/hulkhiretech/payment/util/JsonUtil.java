@@ -68,4 +68,16 @@ public class JsonUtil {
                     exception);
         }
     }
+
+    public <T> T convertJsonToObject(String json, Class<T> type) {
+        try {
+            return objectMapper.readValue(json, type);
+        } catch (JsonProcessingException | IllegalArgumentException exception) {
+            throw new ValidationException(
+                    ErrorCodeEnum.JSON_OBJECT_PREPARATION_FAILED.getErrorCode(),
+                    ErrorCodeEnum.JSON_OBJECT_PREPARATION_FAILED.getErrorMessage(),
+                    HttpStatus.BAD_REQUEST,
+                    exception);
+        }
+    }
 }

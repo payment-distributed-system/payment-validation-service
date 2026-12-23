@@ -13,12 +13,15 @@ public enum ErrorCodeEnum {
     HMAC_GENERATION_FAILED("10008", "Unable to generate HMAC-SHA256 signature"),
     READ_LISTENER_MISSING("10009", "ReadListener must not be null"),
     DUPLICATE_MERCHANT_TXN_REFERENCE("10010", "Transaction is failed due to duplicate merchant transaction reference"),
-    PAYMENT_ATTEMPT_THRESHOLD_EXCEEDED("10011", "Payment attempt threshold exceeded");
+    PAYMENT_ATTEMPT_THRESHOLD_EXCEEDED("10011", "Payment attempt threshold exceeded"),
+    HTTP_SERVICE_FAILED("10012", "HTTP service call failed"),
+    INVALID_CHECKOUT_SESSION_RESPONSE("10013", "Invalid checkout session response received"),
+    STRIPE_ERROR("10014", "Stripe checkout session request failed");
 
     private final String errorCode;
     private final String errorMessage;
 
-    ErrorCodeEnum(String errorCode, String errorMessage) {
+    private  ErrorCodeEnum(String errorCode, String errorMessage) {
         this.errorCode = errorCode;
         this.errorMessage = errorMessage;
     }

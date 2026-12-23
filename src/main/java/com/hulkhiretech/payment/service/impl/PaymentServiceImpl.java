@@ -8,7 +8,7 @@ import org.springframework.stereotype.Service;
 import com.hulkhiretech.payment.pojo.PaymentRequest;
 import com.hulkhiretech.payment.service.BusinessValidator;
 import com.hulkhiretech.payment.service.PaymentService;
-import com.hulkhiretech.payment.service.cache.ValidatorCache;
+import com.hulkhiretech.payment.service.ValidatorCache;
 import com.hulkhiretech.payment.service.impl.validator.ValidatorRuleEnum;
 
 import lombok.extern.slf4j.Slf4j;

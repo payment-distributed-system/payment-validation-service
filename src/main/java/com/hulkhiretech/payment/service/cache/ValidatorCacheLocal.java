@@ -7,10 +7,12 @@ import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
 
+import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.stereotype.Service;
 
 import com.hulkhiretech.payment.entity.ValidationRuleEntity;
 import com.hulkhiretech.payment.repository.ValidationRuleRepository;
+import com.hulkhiretech.payment.service.ValidatorCache;
 
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
@@ -18,7 +20,8 @@ import lombok.extern.slf4j.Slf4j;
 @Slf4j
 @RequiredArgsConstructor
 @Service
-public class ValidatorCache {
+@ConditionalOnProperty(name = "validator.type", havingValue = "local")
+public class ValidatorCacheLocal implements ValidatorCache {
     private final ValidationRuleRepository validationRuleRepository;
 
     List<String> validatorRules;
@@ -49,12 +52,12 @@ public class ValidatorCache {
         log.info("Validator data loaded");
     }
 
-
+    @Override
     public List<String> getValidatorRules() {
         return validatorRules;
     }
 
-
+    @Override
     public Map<String, String> getValidatorParams(String validatorName) {
         return validatorParams.get(validatorName);
     }

@@ -16,7 +16,8 @@ public enum ErrorCodeEnum {
     PAYMENT_ATTEMPT_THRESHOLD_EXCEEDED("10011", "Payment attempt threshold exceeded"),
     HTTP_SERVICE_FAILED("10012", "HTTP service call failed"),
     INVALID_CHECKOUT_SESSION_RESPONSE("10013", "Invalid checkout session response received"),
-    STRIPE_ERROR("10014", "Stripe checkout session request failed");
+    STRIPE_ERROR("10014", "Stripe checkout session request failed"),
+    VALIDATION_ERROR("10015", "Request validation failed");
 
     private final String errorCode;
     private final String errorMessage;

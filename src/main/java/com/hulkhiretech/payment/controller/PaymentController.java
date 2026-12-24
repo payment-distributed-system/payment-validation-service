@@ -9,6 +9,8 @@ import com.hulkhiretech.payment.pojo.PaymentRequest;
 import com.hulkhiretech.payment.pojo.PaymentResponse;
 import com.hulkhiretech.payment.service.PaymentService;
 
+import jakarta.validation.Valid;
+
 import lombok.extern.slf4j.Slf4j;
 
 @RestController
@@ -22,7 +24,7 @@ public class PaymentController {
     }
 
     @PostMapping("/v1/payments")
-    public PaymentResponse createPayment(@RequestBody PaymentRequest request,
+    public PaymentResponse createPayment(@Valid @RequestBody PaymentRequest request,
                                 @RequestHeader("Hmac-Signature") String signature) {
         log.info("PaymentController.createPayment() called with request: {}", request);
         PaymentResponse response=PaymentService.createPayment(request);

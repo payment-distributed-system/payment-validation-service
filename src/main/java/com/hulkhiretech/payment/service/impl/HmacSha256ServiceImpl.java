@@ -1,5 +1,8 @@
 package com.hulkhiretech.payment.service.impl;
 
+import static com.hulkhiretech.payment.constant.Constant.HMAC_SHA256;
+import static com.hulkhiretech.payment.constant.Constant.MERCHANT_SECRET_KEY;
+
 import java.nio.charset.StandardCharsets;
 import java.security.GeneralSecurityException;
 import java.util.Base64;
@@ -22,9 +25,6 @@ import lombok.extern.slf4j.Slf4j;
 @RequiredArgsConstructor
 public class HmacSha256ServiceImpl implements HmacSha256Service {
 
-    private static final String HMAC_SHA256 = "HmacSHA256";
-
-    private final String secretKey="merchant-secret-key";
     private final JsonUtil jsonUtil;
 
 
@@ -68,7 +68,7 @@ public class HmacSha256ServiceImpl implements HmacSha256Service {
         log.info("Using signature: {}", signature);
         try {
             Mac mac = Mac.getInstance(HMAC_SHA256);
-            mac.init(new SecretKeySpec(secretKey.getBytes(StandardCharsets.UTF_8), HMAC_SHA256));
+            mac.init(new SecretKeySpec(MERCHANT_SECRET_KEY.getBytes(StandardCharsets.UTF_8), HMAC_SHA256));
             byte[] generatedSignature = mac.doFinal(jsonRequest.getBytes(StandardCharsets.UTF_8));
             return Base64.getEncoder().encodeToString(generatedSignature);
         } catch (GeneralSecurityException exception) {

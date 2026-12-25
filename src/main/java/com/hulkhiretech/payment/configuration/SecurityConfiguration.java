@@ -30,6 +30,7 @@ public class SecurityConfiguration {
 		
 		http
 		.csrf(csrf -> csrf.disable())
+		.securityMatcher("/v1/payments/**")
 		.authorizeHttpRequests(authorize ->
 			authorize
 				.anyRequest().authenticated()

@@ -17,7 +17,8 @@ public enum ErrorCodeEnum {
     HTTP_SERVICE_FAILED("10012", "HTTP service call failed"),
     INVALID_CHECKOUT_SESSION_RESPONSE("10013", "Invalid checkout session response received"),
     STRIPE_ERROR("10014", "Stripe checkout session request failed"),
-    VALIDATION_ERROR("10015", "Request validation failed");
+    VALIDATION_ERROR("10015", "Request validation failed"),
+    UNABLE_TO_CONNECT_TO_STRIPE_PROVIDER("10016", "Unable to connect to Stripe provider");
 
     private final String errorCode;
     private final String errorMessage;

@@ -1,0 +1,57 @@
+[INFO ] 2026-12-28 17:24:00.140 [restartedMain] [] [] [payment-validation-service] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@40d89d3
+[INFO ] 2026-12-28 17:24:00.150 [restartedMain] [] [] [payment-validation-service] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+[INFO ] 2026-12-28 17:24:00.361 [restartedMain] [] [] [payment-validation-service] org.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.42
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+[INFO ] 2026-12-28 17:24:02.568 [restartedMain] [] [] [payment-validation-service] org.hibernate.engine.transaction.jta.platform.internal.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+[INFO ] 2026-12-28 17:24:02.660 [restartedMain] [] [] [payment-validation-service] org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+[INFO ] 2026-12-28 17:24:04.483 [restartedMain] [] [] [payment-validation-service] org.springframework.data.jpa.repository.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+[INFO ] 2026-12-28 17:24:05.781 [restartedMain] [] [] [payment-validation-service] com.hulkhiretech.payment.service.cache.ValidatorCacheLocal - Initializing ValidatorCache
+[INFO ] 2026-12-28 17:24:06.074 [restartedMain] [] [] [payment-validation-service] com.hulkhiretech.payment.service.cache.ValidatorCacheLocal - Validator rules loaded: [DUPLICATION_TXN_RULE, PAYMENT_ATTEMPT_THRESHOLD_RULE]
+[INFO ] 2026-12-28 17:24:06.075 [restartedMain] [] [] [payment-validation-service] com.hulkhiretech.payment.service.cache.ValidatorCacheLocal - Validator parameters loaded: {PAYMENT_ATTEMPT_THRESHOLD_RULE={duration_in_mins=2, max_payment_threshold=5}, DUPLICATION_TXN_RULE={}}
+[INFO ] 2026-12-28 17:24:06.075 [restartedMain] [] [] [payment-validation-service] com.hulkhiretech.payment.service.cache.ValidatorCacheLocal - Validator data loaded
+[TRACE] 2026-12-28 17:24:06.823 [restartedMain] [] [] [payment-validation-service] org.springframework.security.config.annotation.authentication.configuration.AuthenticationConfiguration$EnableGlobalAuthenticationAutowiredConfigurer - Eagerly initializing {securityConfiguration=com.hulkhiretech.payment.configuration.SecurityConfiguration$$SpringCGLIB$$0@46da61b4}
+[DEBUG] 2026-12-28 17:24:06.826 [restartedMain] [] [] [payment-validation-service] org.springframework.security.config.annotation.authentication.configuration.AuthenticationConfiguration$DefaultPasswordEncoderAuthenticationManagerBuilder - No authenticationProviders and no parentAuthenticationManager defined. Returning null.
+[INFO ] 2026-12-28 17:24:09.112 [restartedMain] [] [] [payment-validation-service] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 27 endpoints beneath base path '/actuator'
+[DEBUG] 2026-12-28 17:24:09.387 [restartedMain] [] [] [payment-validation-service] org.springframework.security.web.DefaultSecurityFilterChain - Will secure Or [Mvc [pattern='/v1/payments/**']] with filters: ExceptionHandlerFilterHey, DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, HMACFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+[WARN ] 2026-12-28 17:24:11.668 [restartedMain] [] [] [payment-validation-service] org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer - Unable to start LiveReload server
+[INFO ] 2026-12-28 17:24:11.772 [restartedMain] [] [] [payment-validation-service] org.springframework.cloud.netflix.eureka.config.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+[WARN ] 2026-12-28 17:24:11.947 [restartedMain] [] [] [payment-validation-service] org.springframework.cloud.loadbalancer.config.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+[INFO ] 2026-12-28 17:24:12.178 [restartedMain] [] [] [payment-validation-service] org.springframework.cloud.netflix.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+[INFO ] 2026-12-28 17:24:12.239 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+[INFO ] 2026-12-28 17:24:12.248 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.shared.resolver.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+[INFO ] 2026-12-28 17:24:12.274 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Disable delta property : false
+[INFO ] 2026-12-28 17:24:12.275 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+[INFO ] 2026-12-28 17:24:12.275 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+[INFO ] 2026-12-28 17:24:12.275 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Application is null : false
+[INFO ] 2026-12-28 17:24:12.275 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+[INFO ] 2026-12-28 17:24:12.277 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Application version is -1: true
+[INFO ] 2026-12-28 17:24:12.277 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+[INFO ] 2026-12-28 17:24:12.632 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - The response status is 200
+[INFO ] 2026-12-28 17:24:12.635 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 5
+[INFO ] 2026-12-28 17:24:12.639 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+[INFO ] 2026-12-28 17:24:12.642 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1798458852641 with initial instances count: 0
+[INFO ] 2026-12-28 17:24:12.662 [restartedMain] [] [] [payment-validation-service] org.springframework.cloud.netflix.eureka.serviceregistry.EurekaServiceRegistry - Registering application PAYMENT-VALIDATION-SERVICE with eureka with status UP
+[INFO ] 2026-12-28 17:24:12.665 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1798458852665, current=UP, previous=STARTING]
+[INFO ] 2026-12-28 17:24:12.667 [DiscoveryClient-InstanceInfoReplicator-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - DiscoveryClient_PAYMENT-VALIDATION-SERVICE/payment-validation-service:192.168.55.103:8081: registering service...
+[INFO ] 2026-12-28 17:24:12.668 [restartedMain] [] [] [payment-validation-service] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+[INFO ] 2026-12-28 17:24:12.787 [restartedMain] [] [] [payment-validation-service] org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+[INFO ] 2026-12-28 17:24:12.790 [restartedMain] [] [] [payment-validation-service] org.springframework.cloud.netflix.eureka.serviceregistry.EurekaAutoServiceRegistration - Updating port to 8081
+[INFO ] 2026-12-28 17:24:12.813 [DiscoveryClient-InstanceInfoReplicator-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - DiscoveryClient_PAYMENT-VALIDATION-SERVICE/payment-validation-service:192.168.55.103:8081 - registration status: 204
+[INFO ] 2026-12-28 17:24:12.878 [restartedMain] [] [] [payment-validation-service] com.hulkhiretech.payment.PaymentValidationServiceApplication - Started PaymentValidationServiceApplication in 27.561 seconds (process running for 29.881)
+[INFO ] 2026-12-28 17:24:13.925 [RMI TCP Connection(1)-192.168.55.103] [] [] [payment-validation-service] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO ] 2026-12-28 17:24:13.926 [RMI TCP Connection(1)-192.168.55.103] [] [] [payment-validation-service] org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+[INFO ] 2026-12-28 17:24:13.929 [RMI TCP Connection(1)-192.168.55.103] [] [] [payment-validation-service] org.springframework.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+[INFO ] 2026-12-28 17:24:42.637 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Disable delta property : false
+[INFO ] 2026-12-28 17:24:42.639 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+[INFO ] 2026-12-28 17:24:42.640 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+[INFO ] 2026-12-28 17:24:42.641 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Application is null : false
+[INFO ] 2026-12-28 17:24:42.642 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+[INFO ] 2026-12-28 17:24:42.642 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Application version is -1: false
+[INFO ] 2026-12-28 17:24:42.642 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+[INFO ] 2026-12-28 17:24:42.685 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - The response status is 200

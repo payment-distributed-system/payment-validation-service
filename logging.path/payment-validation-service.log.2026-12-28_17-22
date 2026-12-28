@@ -1,0 +1,8 @@
+[INFO ] 2026-12-28 17:22:08.322 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Disable delta property : false
+[INFO ] 2026-12-28 17:22:08.325 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+[INFO ] 2026-12-28 17:22:08.325 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+[INFO ] 2026-12-28 17:22:08.326 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Application is null : false
+[INFO ] 2026-12-28 17:22:08.345 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+[INFO ] 2026-12-28 17:22:08.345 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Application version is -1: false
+[INFO ] 2026-12-28 17:22:08.347 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+[INFO ] 2026-12-28 17:22:08.382 [DiscoveryClient-CacheRefreshExecutor-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - The response status is 200

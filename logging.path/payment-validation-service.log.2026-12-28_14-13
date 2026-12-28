@@ -1,1 +1,0 @@
-[INFO ] 2026-12-28 14:13:02.969 [AsyncResolver-bootstrap-executor-%d] [] [] [payment-validation-service] com.netflix.discovery.shared.resolver.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration

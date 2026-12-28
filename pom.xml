@@ -101,6 +101,13 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-aop</artifactId>
 		</dependency>
+
+		<!-- netfilx eureka client -->
+		<dependency>
+        	<groupId>org.springframework.cloud</groupId>
+        	<artifactId>spring-cloud-starter-netflix-eureka-client</artifactId>
+    	</dependency>
+
  
 		<!-- add logging dependency micrometer -->
 		<dependency>

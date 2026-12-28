@@ -1,0 +1,264 @@
+[INFO ] 2026-12-28 13:58:01.080 [restartedMain] [] [] [payment-validation-service] org.springframework.boot.actuate.endpoint.web.EndpointLinksResolver - Exposing 27 endpoints beneath base path '/actuator'
+[DEBUG] 2026-12-28 13:58:01.226 [restartedMain] [] [] [payment-validation-service] org.springframework.security.web.DefaultSecurityFilterChain - Will secure Or [Mvc [pattern='/v1/payments/**']] with filters: ExceptionHandlerFilterHey, DisableEncodeUrlFilter, WebAsyncManagerIntegrationFilter, SecurityContextHolderFilter, HeaderWriterFilter, LogoutFilter, HMACFilter, RequestCacheAwareFilter, SecurityContextHolderAwareRequestFilter, AnonymousAuthenticationFilter, SessionManagementFilter, ExceptionTranslationFilter, AuthorizationFilter
+[WARN ] 2026-12-28 13:58:02.615 [restartedMain] [] [] [payment-validation-service] org.springframework.boot.devtools.autoconfigure.OptionalLiveReloadServer - Unable to start LiveReload server
+[INFO ] 2026-12-28 13:58:02.675 [restartedMain] [] [] [payment-validation-service] org.springframework.cloud.netflix.eureka.config.DiscoveryClientOptionalArgsConfiguration - Eureka HTTP Client uses RestTemplate.
+[WARN ] 2026-12-28 13:58:02.787 [restartedMain] [] [] [payment-validation-service] org.springframework.cloud.loadbalancer.config.LoadBalancerCacheAutoConfiguration$LoadBalancerCaffeineWarnLogger - Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+[INFO ] 2026-12-28 13:58:02.894 [restartedMain] [] [] [payment-validation-service] org.springframework.cloud.netflix.eureka.InstanceInfoFactory - Setting initial instance status as: STARTING
+[INFO ] 2026-12-28 13:58:02.923 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Initializing Eureka in region us-east-1
+[INFO ] 2026-12-28 13:58:02.927 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.shared.resolver.aws.ConfigClusterResolver - Resolving eureka endpoints via configuration
+[INFO ] 2026-12-28 13:58:02.937 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Disable delta property : false
+[INFO ] 2026-12-28 13:58:02.937 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Single vip registry refresh property : null
+[INFO ] 2026-12-28 13:58:02.937 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Force full registry fetch : false
+[INFO ] 2026-12-28 13:58:02.937 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Application is null : false
+[INFO ] 2026-12-28 13:58:02.937 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Registered Applications size is zero : true
+[INFO ] 2026-12-28 13:58:02.937 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Application version is -1: true
+[INFO ] 2026-12-28 13:58:02.937 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Getting all instance registry info from the eureka server
+[INFO ] 2026-12-28 13:58:03.179 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - The response status is 200
+[INFO ] 2026-12-28 13:58:03.181 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Starting heartbeat executor: renew interval is: 5
+[INFO ] 2026-12-28 13:58:03.184 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.InstanceInfoReplicator - InstanceInfoReplicator onDemand update allowed rate per min is 4
+[INFO ] 2026-12-28 13:58:03.187 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Discovery Client initialized at timestamp 1798446483185 with initial instances count: 2
+[INFO ] 2026-12-28 13:58:03.199 [restartedMain] [] [] [payment-validation-service] org.springframework.cloud.netflix.eureka.serviceregistry.EurekaServiceRegistry - Registering application PAYMENT-VALIDATION-SERVICE with eureka with status UP
+[INFO ] 2026-12-28 13:58:03.200 [restartedMain] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - Saw local status change event StatusChangeEvent [timestamp=1798446483200, current=UP, previous=STARTING]
+[INFO ] 2026-12-28 13:58:03.203 [DiscoveryClient-InstanceInfoReplicator-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - DiscoveryClient_PAYMENT-VALIDATION-SERVICE/payment-validation-service:192.168.55.101:8081: registering service...
+[INFO ] 2026-12-28 13:58:03.203 [restartedMain] [] [] [payment-validation-service] org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+[INFO ] 2026-12-28 13:58:03.230 [restartedMain] [] [] [payment-validation-service] org.springframework.boot.web.embedded.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+[INFO ] 2026-12-28 13:58:03.232 [restartedMain] [] [] [payment-validation-service] org.springframework.cloud.netflix.eureka.serviceregistry.EurekaAutoServiceRegistration - Updating port to 8081
+[INFO ] 2026-12-28 13:58:03.265 [DiscoveryClient-InstanceInfoReplicator-%d] [] [] [payment-validation-service] com.netflix.discovery.DiscoveryClient - DiscoveryClient_PAYMENT-VALIDATION-SERVICE/payment-validation-service:192.168.55.101:8081 - registration status: 204
+[INFO ] 2026-12-28 13:58:03.265 [restartedMain] [] [] [payment-validation-service] com.hulkhiretech.payment.PaymentValidationServiceApplication - Started PaymentValidationServiceApplication in 13.168 seconds (process running for 14.347)
+[INFO ] 2026-12-28 13:58:03.622 [RMI TCP Connection(1)-192.168.55.101] [] [] [payment-validation-service] org.apache.catalina.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+[INFO ] 2026-12-28 13:58:03.622 [RMI TCP Connection(1)-192.168.55.101] [] [] [payment-validation-service] org.springframework.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+[INFO ] 2026-12-28 13:58:03.623 [RMI TCP Connection(1)-192.168.55.101] [] [] [payment-validation-service] org.springframework.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+[TRACE] 2026-12-28 13:58:21.344 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [09a52723a3eda1fe] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Trying to match request against DefaultSecurityFilterChain defined as 'filterChain' in [class path resource [com/hulkhiretech/payment/configuration/SecurityConfiguration.class]] matching [Or [Mvc [pattern='/v1/payments/**']]] and having filters [ExceptionHandlerFilterHey, DisableEncodeUrl, WebAsyncManagerIntegration, SecurityContextHolder, HeaderWriter, Logout, HMAC, RequestCacheAware, SecurityContextHolderAwareRequest, AnonymousAuthentication, SessionManagement, ExceptionTranslation, Authorization] (1/1)
+[DEBUG] 2026-12-28 13:58:21.345 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [09a52723a3eda1fe] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Securing POST /v1/payments
+[TRACE] 2026-12-28 13:58:21.349 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [09a52723a3eda1fe] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Invoking ExceptionHandlerFilterHey (1/13)
+[INFO ] 2026-12-28 13:58:21.353 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] com.hulkhiretech.payment.security.ExceptionHandlerFilterHey - ExceptionHandlerFilter before doFilter
+[TRACE] 2026-12-28 13:58:21.353 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Invoking DisableEncodeUrlFilter (2/13)
+[TRACE] 2026-12-28 13:58:21.353 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Invoking WebAsyncManagerIntegrationFilter (3/13)
+[TRACE] 2026-12-28 13:58:21.355 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Invoking SecurityContextHolderFilter (4/13)
+[TRACE] 2026-12-28 13:58:21.358 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Invoking HeaderWriterFilter (5/13)
+[TRACE] 2026-12-28 13:58:21.359 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Invoking LogoutFilter (6/13)
+[TRACE] 2026-12-28 13:58:21.361 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.authentication.logout.LogoutFilter - Did not match request to Or [Ant [pattern='/logout', GET], Ant [pattern='/logout', POST], Ant [pattern='/logout', PUT], Ant [pattern='/logout', DELETE]]
+[TRACE] 2026-12-28 13:58:21.361 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Invoking HMACFilter (7/13)
+[INFO ] 2026-12-28 13:58:21.361 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] com.hulkhiretech.payment.security.HMACFilter - >> in HMACFilter 
+[INFO ] 2026-12-28 13:58:21.362 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] com.hulkhiretech.payment.security.HMACFilter - Request received: /v1/payments
+[INFO ] 2026-12-28 13:58:21.362 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] com.hulkhiretech.payment.security.HMACFilter - Incoming HMAC signature: UyKE9Vtddbihz60dhmEOTxJHxLtmltFnVdvBYT0TrHU=
+[INFO ] 2026-12-28 13:58:21.368 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] com.hulkhiretech.payment.security.HMACFilter - Incoming request body: {  "user": {    "endUserId": "user-uk-003",    "firstName": "Jane",    "lastName": "Smith",    "email": "jane.smith@example.com",    "phone": "+447700900123",    "country": "GB",    "locale": "en-GB"  },  "payment": {    "totalAmount": 84998,    "currency": "EUR",    "paymentType": "SALE",    "paymentMethod": "APM",    "provider": "STRIPE",    "merchantTxnRef": "merchant-txn-uk-00042",    "cancelUrl": "https://example.com/payment/cancel",    "successUrl": "https://example.com/payment/success",    "lineItems": [      {        "quantity": 1,        "currency": "EUR",        "productName": "Iphone",        "unitAmount": 79999      },      {        "quantity": 1,        "currency": "EUR",        "productName": "Wireless mouse",        "unitAmount": 4999      }    ]  }}
+[INFO ] 2026-12-28 13:58:21.375 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] com.hulkhiretech.payment.security.HMACFilter - Prepared request body: {"user":{"endUserId":"user-uk-003","firstName":"Jane","lastName":"Smith","email":"jane.smith@example.com","phone":"+447700900123","country":"GB","locale":"en-GB"},"payment":{"totalAmount":84998,"currency":"EUR","paymentType":"SALE","paymentMethod":"APM","provider":"STRIPE","merchantTxnRef":"merchant-txn-uk-00042","cancelUrl":"https://example.com/payment/cancel","successUrl":"https://example.com/payment/success","lineItems":[{"quantity":1,"currency":"EUR","productName":"Iphone","unitAmount":79999},{"quantity":1,"currency":"EUR","productName":"Wireless mouse","unitAmount":4999}]}}
+[INFO ] 2026-12-28 13:58:21.378 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] com.hulkhiretech.payment.service.impl.HmacSha256ServiceImpl - jsonRequest: {"user":{"endUserId":"user-uk-003","firstName":"Jane","lastName":"Smith","email":"jane.smith@example.com","phone":"+447700900123","country":"GB","locale":"en-GB"},"payment":{"totalAmount":84998,"currency":"EUR","paymentType":"SALE","paymentMethod":"APM","provider":"STRIPE","merchantTxnRef":"merchant-txn-uk-00042","cancelUrl":"https://example.com/payment/cancel","successUrl":"https://example.com/payment/success","lineItems":[{"quantity":1,"currency":"EUR","productName":"Iphone","unitAmount":79999},{"quantity":1,"currency":"EUR","productName":"Wireless mouse","unitAmount":4999}]}}
+[INFO ] 2026-12-28 13:58:21.378 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] com.hulkhiretech.payment.service.impl.HmacSha256ServiceImpl - incomngSignature: UyKE9Vtddbihz60dhmEOTxJHxLtmltFnVdvBYT0TrHU=
+[INFO ] 2026-12-28 13:58:21.380 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] com.hulkhiretech.payment.service.impl.HmacSha256ServiceImpl - Canonical JSON: {"user":{"endUserId":"user-uk-003","firstName":"Jane","lastName":"Smith","email":"jane.smith@example.com","phone":"+447700900123","country":"GB","locale":"en-GB"},"payment":{"totalAmount":84998,"currency":"EUR","paymentType":"SALE","paymentMethod":"APM","provider":"STRIPE","merchantTxnRef":"merchant-txn-uk-00042","cancelUrl":"https://example.com/payment/cancel","successUrl":"https://example.com/payment/success","lineItems":[{"quantity":1,"currency":"EUR","productName":"Iphone","unitAmount":79999},{"quantity":1,"currency":"EUR","productName":"Wireless mouse","unitAmount":4999}]}}
+[INFO ] 2026-12-28 13:58:21.380 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] com.hulkhiretech.payment.service.impl.HmacSha256ServiceImpl - Generating HMAC-SHA256 signature for JSON request: {"user":{"endUserId":"user-uk-003","firstName":"Jane","lastName":"Smith","email":"jane.smith@example.com","phone":"+447700900123","country":"GB","locale":"en-GB"},"payment":{"totalAmount":84998,"currency":"EUR","paymentType":"SALE","paymentMethod":"APM","provider":"STRIPE","merchantTxnRef":"merchant-txn-uk-00042","cancelUrl":"https://example.com/payment/cancel","successUrl":"https://example.com/payment/success","lineItems":[{"quantity":1,"currency":"EUR","productName":"Iphone","unitAmount":79999},{"quantity":1,"currency":"EUR","productName":"Wireless mouse","unitAmount":4999}]}}
+[INFO ] 2026-12-28 13:58:21.380 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] com.hulkhiretech.payment.service.impl.HmacSha256ServiceImpl - Using signature: UyKE9Vtddbihz60dhmEOTxJHxLtmltFnVdvBYT0TrHU=
+[INFO ] 2026-12-28 13:58:21.382 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] com.hulkhiretech.payment.service.impl.HmacSha256ServiceImpl - Hmac-Signature is valid
+[TRACE] 2026-12-28 13:58:21.383 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Invoking RequestCacheAwareFilter (8/13)
+[TRACE] 2026-12-28 13:58:21.384 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Invoking SecurityContextHolderAwareRequestFilter (9/13)
+[TRACE] 2026-12-28 13:58:21.385 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Invoking AnonymousAuthenticationFilter (10/13)
+[TRACE] 2026-12-28 13:58:21.386 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Invoking SessionManagementFilter (11/13)
+[TRACE] 2026-12-28 13:58:21.387 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.authentication.AnonymousAuthenticationFilter - Did not set SecurityContextHolder since already authenticated HmacAuthenticationToken [Principal=MERCHANT, Credentials=[PROTECTED], Authenticated=true, Details=UyKE9Vtddbihz60dhmEOTxJHxLtmltFnVdvBYT0TrHU=, Granted Authorities=[]]
+[TRACE] 2026-12-28 13:58:21.387 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.authentication.session.CompositeSessionAuthenticationStrategy - Preparing session with ChangeSessionIdAuthenticationStrategy (1/1)
+[TRACE] 2026-12-28 13:58:21.387 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Invoking ExceptionTranslationFilter (12/13)
+[TRACE] 2026-12-28 13:58:21.387 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [92dfdf8edcb569ae] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Invoking AuthorizationFilter (13/13)
+[TRACE] 2026-12-28 13:58:21.390 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [12579f7608f483af] [payment-validation-service] org.springframework.security.web.access.intercept.RequestMatcherDelegatingAuthorizationManager - Authorizing POST /v1/payments
+[TRACE] 2026-12-28 13:58:21.390 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [12579f7608f483af] [payment-validation-service] org.springframework.security.web.access.intercept.RequestMatcherDelegatingAuthorizationManager - Checking authorization on POST /v1/payments using org.springframework.security.authorization.AuthenticatedAuthorizationManager@324e87f3
+[DEBUG] 2026-12-28 13:58:21.394 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] org.springframework.security.web.FilterChainProxy - Secured POST /v1/payments
+[INFO ] 2026-12-28 13:58:21.563 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.controller.PaymentController - PaymentController.createPayment() called with request: PaymentRequest(user=PaymentRequest.User(endUserId=user-uk-003, firstName=Jane, lastName=Smith, email=jane.smith@example.com, phone=+447700900123, country=GB, locale=en-GB), payment=PaymentRequest.Payment(totalAmount=84998, currency=EUR, paymentType=SALE, paymentMethod=APM, provider=STRIPE, merchantTxnRef=merchant-txn-uk-00042, cancelUrl=https://example.com/payment/cancel, successUrl=https://example.com/payment/success, lineItems=[PaymentRequest.LineItem(quantity=1, currency=EUR, productName=Iphone, unitAmount=79999), PaymentRequest.LineItem(quantity=1, currency=EUR, productName=Wireless mouse, unitAmount=4999)]))
+[INFO ] 2026-12-28 13:58:21.565 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.PaymentServiceImpl - PaymentServiceImpl.createPayment() called with request: PaymentRequest(user=PaymentRequest.User(endUserId=user-uk-003, firstName=Jane, lastName=Smith, email=jane.smith@example.com, phone=+447700900123, country=GB, locale=en-GB), payment=PaymentRequest.Payment(totalAmount=84998, currency=EUR, paymentType=SALE, paymentMethod=APM, provider=STRIPE, merchantTxnRef=merchant-txn-uk-00042, cancelUrl=https://example.com/payment/cancel, successUrl=https://example.com/payment/success, lineItems=[PaymentRequest.LineItem(quantity=1, currency=EUR, productName=Iphone, unitAmount=79999), PaymentRequest.LineItem(quantity=1, currency=EUR, productName=Wireless mouse, unitAmount=4999)]))
+[INFO ] 2026-12-28 13:58:21.565 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.PaymentServiceImpl - Validator rules to be executed: [DUPLICATION_TXN_RULE, PAYMENT_ATTEMPT_THRESHOLD_RULE]
+[INFO ] 2026-12-28 13:58:21.567 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.PaymentServiceImpl - Running validator: DUPLICATION_TXN_RULE - Bean reference: com.hulkhiretech.payment.service.impl.validator.DuplicateTxnCheck@7c86bf7c
+[INFO ] 2026-12-28 13:58:21.567 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.validator.DuplicateTxnCheck - ===>DuplicateTxnCheck called
+[INFO ] 2026-12-28 13:58:21.633 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.validator.DuplicateTxnCheck - successfully saved in the database
+[INFO ] 2026-12-28 13:58:21.634 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.PaymentServiceImpl - Running validator: PAYMENT_ATTEMPT_THRESHOLD_RULE - Bean reference: com.hulkhiretech.payment.service.impl.validator.PaymentAttemptThresholdCheck@e706ee2
+[INFO ] 2026-12-28 13:58:21.634 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.validator.PaymentAttemptThresholdCheck - PaymentAttemptThresholdCheck is called
+[INFO ] 2026-12-28 13:58:21.634 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.validator.PaymentAttemptThresholdCheck - PaymentAttemptThresholdCheck parameters retrieved from cache: {duration_in_mins=2, max_payment_threshold=5}
+[INFO ] 2026-12-28 13:58:21.634 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.validator.PaymentAttemptThresholdCheck - PaymentAttemptThresholdCheck parameters - threshold: 5, durationInMinutes: 2
+[INFO ] 2026-12-28 13:58:21.659 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.validator.PaymentAttemptThresholdCheck - Found 1 payment attempts for endUserId: user-uk-003
+[INFO ] 2026-12-28 13:58:21.659 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.PaymentServiceImpl - All validations passed for payment request: PaymentRequest(user=PaymentRequest.User(endUserId=user-uk-003, firstName=Jane, lastName=Smith, email=jane.smith@example.com, phone=+447700900123, country=GB, locale=en-GB), payment=PaymentRequest.Payment(totalAmount=84998, currency=EUR, paymentType=SALE, paymentMethod=APM, provider=STRIPE, merchantTxnRef=merchant-txn-uk-00042, cancelUrl=https://example.com/payment/cancel, successUrl=https://example.com/payment/success, lineItems=[PaymentRequest.LineItem(quantity=1, currency=EUR, productName=Iphone, unitAmount=79999), PaymentRequest.LineItem(quantity=1, currency=EUR, productName=Wireless mouse, unitAmount=4999)]))
+[INFO ] 2026-12-28 13:58:21.659 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: Preparing HTTP request for checkout session creation with request: PaymentRequest(user=PaymentRequest.User(endUserId=user-uk-003, firstName=Jane, lastName=Smith, email=jane.smith@example.com, phone=+447700900123, country=GB, locale=en-GB), payment=PaymentRequest.Payment(totalAmount=84998, currency=EUR, paymentType=SALE, paymentMethod=APM, provider=STRIPE, merchantTxnRef=merchant-txn-uk-00042, cancelUrl=https://example.com/payment/cancel, successUrl=https://example.com/payment/success, lineItems=[PaymentRequest.LineItem(quantity=1, currency=EUR, productName=Iphone, unitAmount=79999), PaymentRequest.LineItem(quantity=1, currency=EUR, productName=Wireless mouse, unitAmount=4999)]))
+[INFO ] 2026-12-28 13:58:21.661 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: HTTP request prepared: HttpRequest(url=http://stripe-provider-service/v1/checkout/sessions, method=POST, headers=[Content-Type:"application/json"], body=StripeRequest(cancelUrl=https://example.com/payment/cancel, successUrl=https://example.com/payment/success, lineItems=[StripeRequest.LineItem(quantity=1, currency=EUR, productName=Iphone, unitAmount=79999), StripeRequest.LineItem(quantity=1, currency=EUR, productName=Wireless mouse, unitAmount=4999)]))
+[INFO ] 2026-12-28 13:58:21.670 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.client.StripeClient - Sending HTTP request through the Stripe client
+[INFO ] 2026-12-28 13:58:31.451 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.http.HttpServiceEngine - Received HTTP request in HttpServiceEngine: POST http://stripe-provider-service/v1/checkout/sessions
+[ERROR] 2026-12-28 13:58:49.235 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.http.HttpServiceEngine - HttpServiceEngine: Http Client Error Occured:  
+org.springframework.web.client.HttpServerErrorException$InternalServerError: 500 : "{"errorCode":"30000","errorMessage":"Something went wrong"}"
+	at org.springframework.web.client.HttpServerErrorException.create(HttpServerErrorException.java:102)
+	at org.springframework.web.client.StatusHandler.lambda$defaultHandler$3(StatusHandler.java:89)
+	at org.springframework.web.client.StatusHandler.handle(StatusHandler.java:146)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.applyStatusHandlers(DefaultRestClient.java:826)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.lambda$readBody$4(DefaultRestClient.java:815)
+	at org.springframework.web.client.DefaultRestClient.readWithMessageConverters(DefaultRestClient.java:215)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.readBody(DefaultRestClient.java:814)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.lambda$toEntityInternal$2(DefaultRestClient.java:770)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchangeInternal(DefaultRestClient.java:574)
+	at org.springframework.web.client.DefaultRestClient$DefaultRequestBodyUriSpec.exchange(DefaultRestClient.java:535)
+	at org.springframework.web.client.RestClient$RequestHeadersSpec.exchange(RestClient.java:677)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.executeAndExtract(DefaultRestClient.java:809)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.toEntityInternal(DefaultRestClient.java:769)
+	at org.springframework.web.client.DefaultRestClient$DefaultResponseSpec.toEntity(DefaultRestClient.java:758)
+	at com.hulkhiretech.payment.http.HttpServiceEngine.makeHttpCall(HttpServiceEngine.java:31)
+	at com.hulkhiretech.payment.client.StripeClient.makeHttpCall(StripeClient.java:27)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:359)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163)
+	at org.springframework.aop.aspectj.MethodInvocationProceedingJoinPoint.proceed(MethodInvocationProceedingJoinPoint.java:89)
+	at io.github.resilience4j.circuitbreaker.CircuitBreaker.lambda$decorateCheckedSupplier$0(CircuitBreaker.java:71)
+	at io.github.resilience4j.circuitbreaker.CircuitBreaker.executeCheckedSupplier(CircuitBreaker.java:739)
+	at io.github.resilience4j.spring6.circuitbreaker.configure.CircuitBreakerAspect.defaultHandling(CircuitBreakerAspect.java:179)
+	at io.github.resilience4j.spring6.circuitbreaker.configure.CircuitBreakerAspect.proceed(CircuitBreakerAspect.java:126)
+	at io.github.resilience4j.spring6.circuitbreaker.configure.CircuitBreakerAspect.lambda$circuitBreakerAroundAdvice$0(CircuitBreakerAspect.java:108)
+	at io.github.resilience4j.spring6.fallback.DefaultFallbackDecorator.lambda$decorate$0(DefaultFallbackDecorator.java:36)
+	at io.github.resilience4j.spring6.fallback.FallbackExecutor.execute(FallbackExecutor.java:39)
+	at io.github.resilience4j.spring6.circuitbreaker.configure.CircuitBreakerAspect.circuitBreakerAroundAdvice(CircuitBreakerAspect.java:109)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethodWithGivenArgs(AbstractAspectJAdvice.java:638)
+	at org.springframework.aop.aspectj.AbstractAspectJAdvice.invokeAdviceMethod(AbstractAspectJAdvice.java:628)
+	at org.springframework.aop.aspectj.AspectJAroundAdvice.invoke(AspectJAroundAdvice.java:71)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:173)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:727)
+	at com.hulkhiretech.payment.client.StripeClient$$SpringCGLIB$$0.makeHttpCall(<generated>)
+	at com.hulkhiretech.payment.service.impl.PaymentServiceImpl.createPayment(PaymentServiceImpl.java:52)
+	at com.hulkhiretech.payment.controller.PaymentController.createPayment(PaymentController.java:30)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:257)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:190)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1088)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:978)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:479)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:340)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:82)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:128)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:131)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:85)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:179)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at com.hulkhiretech.payment.security.HMACFilter.doFilterInternal(HMACFilter.java:58)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:107)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:93)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:227)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at com.hulkhiretech.payment.security.ExceptionHandlerFilterHey.doFilterInternal(ExceptionHandlerFilterHey.java:35)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:240)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:323)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:224)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:137)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:233)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:191)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.servlet.handler.HandlerMappingIntrospector.lambda$createCacheFilter$3(HandlerMappingIntrospector.java:243)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebMvcSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebMvcSecurityConfiguration.java:238)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:362)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:278)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:114)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:905)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1190)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+[ERROR] 2026-12-28 13:58:49.247 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.http.HttpServiceEngine - HttpServiceEngine: Response body: {"errorCode":"30000","errorMessage":"Something went wrong"}
+[INFO ] 2026-12-28 13:58:49.249 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.PaymentServiceImpl - Received HTTP response from Stripe: {"errorCode":"30000","errorMessage":"Something went wrong"}
+[INFO ] 2026-12-28 13:58:56.851 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: Processing HTTP response for checkout session creation: <500 INTERNAL_SERVER_ERROR Internal Server Error,{"errorCode":"30000","errorMessage":"Something went wrong"},[Content-Type:"application/json", Transfer-Encoding:"chunked", Date:"Mon, 28 Dec 2026 08:28:41 GMT", Connection:"close"]>
+[INFO ] 2026-12-28 13:58:56.852 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.helper.CheckoutSessionHelper - Stripe response for the 4xx or 5xx error: {"errorCode":"30000","errorMessage":"Something went wrong"}
+[ERROR] 2026-12-28 13:58:56.854 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] com.hulkhiretech.payment.service.impl.helper.CheckoutSessionHelper - CheckoutSessionHelper: Stripe checkout session request failed with status: 500 INTERNAL_SERVER_ERROR, response body: {"errorCode":"30000","errorMessage":"Something went wrong"}
+[TRACE] 2026-12-28 13:58:56.869 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] org.springframework.security.web.header.writers.HstsHeaderWriter - Not injecting HSTS header since it did not match request to [Is Secure]
+[WARN ] 2026-12-28 13:58:56.871 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [01de226817b56ca1] [payment-validation-service] org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Resolved [com.hulkhiretech.payment.exception.ValidationException: Something went wrong]
+[INFO ] 2026-12-28 13:58:56.873 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [343b27cb4c176707] [payment-validation-service] com.hulkhiretech.payment.security.HMACFilter - << out HMACFilter 
+[INFO ] 2026-12-28 13:58:56.874 [http-nio-8081-exec-2] [6b321da58a2e697909a52723a3eda1fe] [343b27cb4c176707] [payment-validation-service] com.hulkhiretech.payment.security.ExceptionHandlerFilterHey - ExceptionHandlerFilter after doFilter

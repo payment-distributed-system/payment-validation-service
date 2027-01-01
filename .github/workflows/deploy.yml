@@ -68,6 +68,6 @@ jobs:
 
             docker rm ${{ env.IMAGE_NAME }}-con || true
 
-            docker run -d --name ${{ env.IMAGE_NAME }}-con -e SPRING_PROFILES_ACTIVE=docker-dev --restart unless-stopped -p 8081:8081 ${{ secrets.DOCKER_USERNAME }}/${{ env.IMAGE_NAME }}:latest
+            docker run -d --name ${{ env.IMAGE_NAME }}-con -e SPRING_PROFILES_ACTIVE=docker-dev --restart unless-stopped  --add-host=host.docker.internal:host-gateway -p 8081:8081 ${{ secrets.DOCKER_USERNAME }}/${{ env.IMAGE_NAME }}:latest
 
             docker image prune -f 
